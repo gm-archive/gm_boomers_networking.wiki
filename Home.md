@@ -6,7 +6,7 @@ Welcome to the `gm_boomers_networking` wiki!
 - creating/closing sockets and network connections is done in a native GameMaker way, so no `tcpconnect(), tcplisten(), tcpaccept()`
 - `while (receivemessage(socket)) {}` is no more; instead, use `GM Async - Networking` in normal way, and to get `async_load[? "buffer"]` into `global.buffer` which is default buffer here (created on game start), use `seize_buffer(async_load[? "buffer"]);`
 - no `resetbuffer_target(), setbuffer(), freebuffer(), peekmessage(), setformat(), lastip(), setsync(), closesocket(), socklasterror(), myhost(), compareip(), sockexit(), sockstart(), hostip(), setsockopt(), getsockopt(), lastport(), getsockid(), tcpip(), setnagle(), tcpconnected(), alder32(), getmacaddress(), iptouint(), uinttoip(), netconnected()`
-- no `udpconnect()` but I'm planning adding UDP in future update
+- no `udpconnect()` - it's replaced by GM native UDP socket + `sendmessage_udp(socket, ip, port, ...)`
 - no `bufferencrypt(), bufferdecrypt()` but if you reeaaaly need it: https://gist.github.com/gnysek/b1a247af0d202af2f87ce4f5d84cee2f
 - no `fileopen, fileclose, filewrite, fileread, filepos, filesetpos, filesize` - as most of them can be done with native GM buffer functions, or with existing a'la 39dll functions
 - no `md5string(), md5buffer()`
