@@ -34,5 +34,6 @@ Welcome to the `gm_boomers_networking` wiki!
 - `bytesleft()` - returns how many bytes left until end of buffer
 
 ### New functions
-In fact there's only one new function (for now), it's:
+
 - `seize_buffer` - to copy `async_load[? "buffer"]` into `global.buffer`
+- `write_sbyte()/read_sbyte()` - as for byte, 39dll by default was reading/writing *UNSIGNED* numbers, and for others *SIGNED* so they have theur *u* versions to write/read unsigned number too, I wanted to add sth similar for bytes to write signed numbers < 0 and >= 128. I choose to add underscore in those function names, as `writesbyte/readsbyte` would just sound like plural version of their names. Also, since 39dll didn't followed rules for this one function, why should I? ;)
