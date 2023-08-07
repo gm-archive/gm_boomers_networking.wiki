@@ -15,3 +15,6 @@ bufferdecrypt("secretcode"); // in fact bufferdecrypt and bufferencrypt does sam
 // readint()...
 // readstring()...
 // etc..
+```
+You'll find `bufferdecrypt()` and `bufferencrypt()` function here:
+https://gist.github.com/gnysek/b1a247af0d202af2f87ce4f5d84cee2f
